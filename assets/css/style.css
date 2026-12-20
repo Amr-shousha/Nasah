@@ -1,6 +1,6 @@
 * {
-  margin: 0px;
-  padding: 0px;
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
 }
 
@@ -12,7 +12,6 @@
 @font-face {
   font-family: "ExpoArabic";
   src: url(../fonts/ExpoArabic/ExpoArabic-Medium.ttf);
-
   font-weight: 700;
 }
 @font-face {
@@ -20,13 +19,12 @@
   src: url(../fonts/ExpoArabic/ExpoArabic-SemiBold.ttf);
   font-weight: 900;
 }
+
 :root {
   --primary-color: #473184;
   --dark-color: #000;
   --light-color: #fff;
   --gray-color: #808080;
-}
-body {
 }
 
 .container {
@@ -35,7 +33,7 @@ body {
   position: relative;
 }
 
-/* need to add to index file boot the foilloing item */
+/* need to add to index file but the following item */
 .section-title-Btn {
   display: flex;
   justify-content: space-between;
@@ -54,6 +52,7 @@ body {
   color: var(--light-color);
   border-radius: 10px;
 }
+
 .section-title {
   text-align: right;
 }
@@ -74,14 +73,11 @@ body {
   font-size: 18px;
   font-weight: 500;
   border-radius: 5px;
-  border: none;
+  border: none !important;
   font-family: "ExpoArabic";
-
   position: relative;
   z-index: 1;
-  transition: 40s ease !important ;
   transition: all 2s ease-in-out !important;
-  border: none !important;
 }
 .button:hover {
   cursor: pointer;
@@ -107,27 +103,23 @@ body {
   border-radius: 2px;
 }
 .button:hover::after {
-  content: "";
-
   width: 100%;
 }
 
 .color-gray-animation p,
-h1,
-h3 {
+.color-gray-animation h1,
+.color-gray-animation h3 {
   position: relative;
   z-index: 4;
-  /* transition: all 2s ease-in-out; */
 }
 .color-gray-animation::after {
   content: "";
   width: 100%;
-  height: 0%;
+  height: 0;
   position: absolute;
   z-index: 0;
   background-color: #00000065;
   transition: all 1s ease-in-out;
-
   bottom: 0;
   right: 0;
 }
@@ -138,7 +130,6 @@ h3 {
 .card-animatio-1 {
   transition: all 1s ease-in-out;
 }
-
 .card-animatio-1:hover {
   transform: translate(-15px, -10px);
 }
@@ -167,7 +158,6 @@ nav .button {
 
 nav {
   background-color: var(--primary-color);
-
   width: 100%;
   position: fixed !important;
   top: 0;
@@ -190,10 +180,10 @@ nav .navbar-toggler-icon {
   position: relative;
 }
 .nav-item::after,
-::before {
+.nav-item::before {
   content: "";
   width: 100%;
-  height: 0%;
+  height: 0;
   border-radius: 5px;
   background: rgb(9, 0, 171);
   background: linear-gradient(
@@ -205,14 +195,11 @@ nav .navbar-toggler-icon {
   position: absolute;
   transition: all 1s ease-in-out;
   z-index: -1;
-  bottom: -4;
 }
-
 .nav-item::after {
   bottom: 0;
   left: 0;
 }
-
 .nav-item:hover::after {
   height: 100% !important;
 }
@@ -226,7 +213,6 @@ header .mainContent #mainImg {
   left: 0;
   top: 0;
   width: 500px;
-  /* transition: all ease ; */
   animation: rotate 30s linear infinite alternate;
 }
 header .mainContent {
@@ -234,29 +220,25 @@ header .mainContent {
   margin-top: 70px;
   margin-bottom: 20px;
 }
-/* header .mainContent #mainImg  */
 
 @keyframes rotate {
   0% {
     transform: rotate(0deg);
   }
-
   50% {
     transform: rotate(20deg);
   }
 }
+
 header {
   font-family: "ExpoArabic";
-  /* overflow: hidden; */
 }
 header #featuresContainer {
   gap: 15px;
 }
-
 header #featuresContainer .feature-card h3 {
   padding: 15px;
 }
-
 header #featuresContainer .feature-card {
   text-align: center;
   width: 250px;
@@ -276,8 +258,6 @@ header .mainContent h1 {
 }
 
 header .mainContent #header-btn {
-  /* margin: 20px 0; */
-
   gap: 60px;
   position: relative;
 }
@@ -292,18 +272,18 @@ header .mainContent .smaller-header-btn {
   align-items: center;
   flex-direction: column;
 }
-
 header .mainContent .bigger-header-btn {
   display: none;
   align-items: center;
 }
 
 header .button {
-  padding: 15 30px;
+  padding: 15px 30px;
   color: var(--light-color);
   background-color: var(--primary-color);
   font-size: 16px;
 }
+
 #pattern {
   position: absolute;
   z-index: 0;
@@ -322,12 +302,9 @@ header .button {
   gap: 20px !important;
   max-width: 800px;
 }
-.mainImg {
-  /* margin-left: -30px; */
-}
 .trust-section .card img {
   position: absolute;
-  top: 10;
+  top: 10px;
   right: -4px;
 }
 .trust-section .card h3 {
@@ -339,14 +316,12 @@ header .button {
   border-radius: 10px;
   padding: 10px 30px 10px 10px;
 }
+
 #about-container {
   gap: 20px !important;
   width: 100%;
 }
 
-#mainContent {
-  /* width: 600px; */
-}
 .experience-image {
   width: 400px;
   height: min-content;
@@ -354,10 +329,8 @@ header .button {
 }
 
 .services-section #mainContent {
-  /* align-items: center; */
   gap: 20px;
   margin-top: 30px;
-  /* padding-right: 40px; */
 }
 .services-section #mainImg {
   position: relative;
@@ -367,7 +340,7 @@ header .button {
 }
 .services-section #mainImg p {
   position: absolute;
-  bottom: 30;
+  bottom: 30px;
   right: 34%;
   color: var(--light-color);
 }
@@ -385,30 +358,26 @@ header .button {
 }
 .services-section #secImg .img p {
   position: absolute;
-  bottom: 20;
-  right: 60;
+  bottom: 20px;
+  right: 60px;
 }
 
 .gallery-section .section-title {
   text-align: center;
 }
-
 .gallery-section .slider {
   display: flex;
   flex-wrap: nowrap;
   gap: 10px;
   align-items: center;
-
   margin: 30px 0;
 }
 .sliderNav {
   width: 220px;
 }
+
 .clients .section-title {
   text-align: center;
-}
-.clients .slide {
-  /* width: 250px; */
 }
 .success .sliderNav {
   margin: auto;
@@ -419,131 +388,136 @@ header .button {
   text-align: center;
   margin: 20px 0;
 }
-
 .success .slider {
   width: 100%;
   text-align: center;
   flex-wrap: wrap;
   gap: 10px;
-
-  margin: 20px 0px;
+  margin: 20px 0;
 }
 
 .clients {
   text-align: center;
 }
-
 .clients #disc {
-  margin: 10 0;
+  margin: 10px 0;
 }
 
-/*  */
-.image-slide p {
-  position: absolute;
-  z-index: 3;
-  color: var(--light-color);
-}
-.image-slide a {
-  position: absolute;
-  z-index: 3;
-
-  color: var(--light-color);
-  text-decoration: none;
-}
-
-.image-slide h3 {
-  position: absolute;
-  z-index: 3;
-  color: var(--light-color);
-  text-align: right;
-}
+/* news & blog cards */
 .image-slide {
   position: relative;
+  width: 350px;
+  border-radius: 10px;
+  overflow: hidden;
 }
+
+.image-slide .overflow {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  overflow: hidden;
+}
+
+.image-slide .overflow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.8) 0%,
+    rgba(0, 0, 0, 0.25) 55%,
+    rgba(0, 0, 0, 0.35) 100%
+  );
+  pointer-events: none;
+  z-index: 2;
+}
+
 .blog-section .image-slide img,
 .news .image-slide img {
-  width: 350px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
+
 .blog-section .image-slider,
 .news .image-slider {
   gap: 20px !important;
 }
 
+.image-slide p,
+.image-slide h3,
+.image-slide a {
+  position: absolute;
+  z-index: 3;
+  color: var(--light-color);
+  margin: 0;
+}
+
 .news .image-slide p {
-  top: 20px;
-  left: 20px;
-}
-.news .image-slide a {
-  bottom: 20px;
-  right: 20px;
-}
-
-.news .image-slide h3 {
-  bottom: 70;
-  right: 11%;
-}
-
-.blog-section .image-slide {
-  /* width:300px;
-    height: 400px; */
-  font-size: 16px;
-}
-/* .blog-section  */
-
-.blog-section .image-slide p {
-  top: 20px;
-  left: 20px;
-  font-size: 16px;
-}
-.blog-section .image-slide a {
-  bottom: 20px;
-  right: 20px;
+  top: 16px;
+  left: 16px;
   font-size: 14px;
 }
 
-.blog-section .image-slide h3 {
-  font-size: 16px;
-
-  bottom: 70;
-  right: 11%;
+.news .image-slide h3 {
+  bottom: 48px;
+  right: 16px;
+  left: 16px;
+  font-size: 18px;
+  line-height: 1.4;
+  text-align: right;
 }
 
-/* teams */
+.news .image-slide a {
+  bottom: 16px;
+  right: 16px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.blog-section .image-slide p {
+  top: 16px;
+  left: 16px;
+  font-size: 16px;
+}
+.blog-section .image-slide a {
+  bottom: 16px;
+  right: 16px;
+  font-size: 14px;
+  text-decoration: none;
+}
+.blog-section .image-slide h3 {
+  font-size: 16px;
+  bottom: 48px;
+  right: 16px;
+  left: 16px;
+}
+
+/* teams & training */
 .team-section .slide,
 .training-section .slide {
   width: 300px;
+  border: 1px solid #8080809d;
+  overflow: hidden;
+  text-align: right;
 }
 .team-section .slider,
 .training-section .slider {
   gap: 20px;
 }
-
 .team-section .slide .content,
 .training-section .slide .content {
   margin-top: 10px;
   text-align: right;
-  padding: 0 10px;
-  padding-bottom: 5px;
+  padding: 0 10px 5px;
 }
-.team-section .slide {
-  border: 1px solid #8080809d;
-  overflow: hidden;
-  text-align: right;
-}
-.team-section .slide a {
-  color: var(--primary-color);
-  text-decoration: none;
-}
-/* training-section */
-.training-section .slide {
-  border: 1px solid #8080809d;
-  overflow: hidden;
-  text-align: right;
-}
+.team-section .slide a,
 .training-section .slide a {
   color: var(--primary-color);
   text-decoration: none;
 }
+
 .overflow {
   overflow: hidden;
 }
@@ -552,22 +526,18 @@ header .button {
 form table {
   text-align: right;
 }
-
 form {
   margin-top: 40px;
-
   gap: 20px;
   font-family: "Tajawal", sans-serif;
 }
 .input-form {
   position: relative;
 }
-
 form textarea {
   width: 600px;
   border: 1px solid var(--gray-color);
   padding: 20px;
-
   resize: none;
 }
 #textarea img {
@@ -577,17 +547,14 @@ form input {
   width: 300px;
   height: 50px;
   border: 1px solid var(--gray-color);
-
   font-family: "Tajawal", sans-serif;
 }
-
 .input-form img {
   height: 25px;
   position: absolute;
   top: calc(50% - 12.5px);
   right: 10px;
 }
-
 #formBtn {
   width: 300px;
   margin-top: 20px;
@@ -596,22 +563,11 @@ form input {
   background-color: var(--primary-color);
   color: var(--light-color);
 }
-/* #mainformContainer{
- display: flex;
- flex-direction: row;
- align-items: center;
- justify-content: space-between;
- 
-} */
 .form #smaller-img {
   display: none;
 }
-/* .form #bigger-img{
-    display: none ;
-} */
 
 /* footer */
-
 footer .container {
   padding: 40px 0;
 }
@@ -619,12 +575,7 @@ footer {
   background-color: var(--primary-color);
   color: var(--light-color);
   width: 100%;
-
-  /* position: fixed;
-     bottom: 0;
-     z-index: 99; */
 }
-
 footer #mainfootercontent h4 {
   margin: 10px 0;
 }
@@ -632,7 +583,6 @@ footer #mainfootercontent {
   width: 35%;
   margin: 10px 0;
 }
-
 footer #pages {
   gap: 10px;
 }
@@ -646,33 +596,26 @@ footer #contact img {
   right: -30px;
 }
 footer p {
-  margin-bottom: 0px !important;
+  margin-bottom: 0 !important;
 }
 
 #phone,
 #email {
   position: relative;
 }
-#phone h5 {
-  margin-bottom: 10px;
-}
+#phone h5,
 #email h5 {
   margin-bottom: 10px;
 }
-#phone img {
-  position: absolute;
-  right: -30;
-}
+#phone img,
 #email img {
   position: absolute;
-  right: -30;
+  right: -30px;
 }
 
 footer .contactContainer {
   padding: 10px 0;
-
   align-items: center;
-
   border-top: var(--light-color) solid 1px;
 }
 footer #contactSection img {
@@ -680,37 +623,32 @@ footer #contactSection img {
 }
 .color {
   fill: gold;
-  color: "red";
+  color: red;
 }
 footer #contactSection {
   width: 100%;
 }
 .contactContainer {
-  margin: 0px;
+  margin: 0;
 }
+
 #reviews .slide {
   margin-top: 20px;
 }
 
 .swiper {
   width: 100%;
-  /* height: 100%; */
 }
-
 .swiper-slide {
   text-align: center;
   font-size: 18px;
   height: 100%;
-  /* background: #ff0f0f; */
   display: flex;
   justify-content: center;
   align-items: center;
   margin-bottom: 10px;
 }
-
 .swiper-slide img {
-  /* display: block; */
-
   object-fit: cover;
   margin-bottom: 10px;
 }
@@ -728,12 +666,11 @@ footer #contactSection {
   font-weight: bold;
   color: var(--swiper-theme-color);
 }
-
 .autoplay-progress svg {
   --progress: 0;
   position: absolute;
   left: 0;
-  top: 0px;
+  top: 0;
   z-index: 10;
   width: 100%;
   height: 100%;
