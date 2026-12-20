@@ -2,6 +2,16 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}html {
+  scroll-behavior: smooth;
+}
+
+section[id],
+#servicesSection,
+#news,
+#work,
+#contact {
+  scroll-margin-top: 100px;
 }
 
 @font-face {
